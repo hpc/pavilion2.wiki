@@ -1,0 +1,1 @@
+Documentation is available via [readthedocs.](https://pavilion2.readthedocs.io/en/latest/).
